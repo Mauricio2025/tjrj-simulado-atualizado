@@ -26,11 +26,15 @@ function App() {
   ];
 
   const [step, setStep] = useState<Step>("config");
-  const [selectedSubjects, setSelectedSubjects] = useState<Subject[]>(allSubjects);
+  const [selectedSubjects, setSelectedSubjects] =
+    useState<Subject[]>(allSubjects);
   const [numQuestions, setNumQuestions] = useState<number>(25);
   const [selectedQuestions, setSelectedQuestions] = useState<Question[]>([]);
   const [answers, setAnswers] = useState<Record<number, number | null>>({});
 
+  // ---------------------------------------------------------------------------
+  // Seleção de matérias e quantidade
+  // ---------------------------------------------------------------------------
   const toggleSubject = (subject: Subject) => {
     setSelectedSubjects((prev) =>
       prev.includes(subject)
@@ -40,7 +44,9 @@ function App() {
   };
 
   const startQuiz = () => {
-    const filtered = questions.filter((q) => selectedSubjects.includes(q.subject));
+    const filtered = questions.filter((q) =>
+      selectedSubjects.includes(q.subject)
+    );
 
     if (filtered.length === 0) {
       alert("Selecione pelo menos uma matéria que tenha questões cadastradas.");
@@ -60,6 +66,42 @@ function App() {
     setStep("quiz");
   };
 
+  // [TREINO PORTUGUÊS] – simulado só com Língua Portuguesa do PDF 05/10/2025
+  const startPortuguesePractice = () => {
+    // tenta usar apenas as questões de Língua Portuguesa vindas do simulado 05/10/2025
+    const portugueseFromSimulado = questions.filter(
+      (q) =>
+        q.subject === "Língua Portuguesa" &&
+        q.source.includes("Simulado Especial TJ-RJ 05/10/2025")
+    );
+
+    const portugueseQuestions =
+      portugueseFromSimulado.length > 0
+        ? portugueseFromSimulado
+        : questions.filter((q) => q.subject === "Língua Portuguesa");
+
+    if (portugueseQuestions.length === 0) {
+      alert("Ainda não há questões cadastradas de Língua Portuguesa.");
+      return;
+    }
+
+    // embaralha todas as questões de Português – a ordem muda a cada tentativa
+    const shuffled = [...portugueseQuestions].sort(
+      () => Math.random() - 0.5
+    );
+
+    const initialAnswers: Record<number, number | null> = {};
+    shuffled.forEach((q) => {
+      initialAnswers[q.id] = null;
+    });
+
+    setSelectedQuestions(shuffled);
+    setAnswers(initialAnswers);
+    // força o filtro visualmente como se só Português estivesse selecionado
+    setSelectedSubjects(["Língua Portuguesa"]);
+    setStep("quiz");
+  };
+
   const handleAnswerChange = (questionId: number, optionIndex: number) => {
     setAnswers((prev) => ({
       ...prev,
@@ -67,6 +109,9 @@ function App() {
     }));
   };
 
+  // ---------------------------------------------------------------------------
+  // Cálculo das estatísticas
+  // ---------------------------------------------------------------------------
   const stats = useMemo(() => {
     if (selectedQuestions.length === 0) {
       return {
@@ -123,6 +168,9 @@ function App() {
     };
   }, [selectedQuestions, answers]);
 
+  // ---------------------------------------------------------------------------
+  // Gerar PDF com gabarito e desempenho
+  // ---------------------------------------------------------------------------
   const handleGeneratePdf = () => {
     if (selectedQuestions.length === 0) return;
 
@@ -189,6 +237,17 @@ function App() {
     doc.save("simulado-tjrj-amanda.pdf");
   };
 
+  // ---------------------------------------------------------------------------
+  // Reset geral para novo simulado
+  // ---------------------------------------------------------------------------
+  const handleNewSimulation = () => {
+    setStep("config");
+    setSelectedSubjects(allSubjects);
+    setNumQuestions(25);
+    setSelectedQuestions([]);
+    setAnswers({});
+  };
+
   return (
     <div className="app-root">
       <header className="app-header">
@@ -230,10 +289,7 @@ function App() {
                   value={numQuestions}
                   onChange={(e) =>
                     setNumQuestions(
-                      Math.max(
-                        1,
-                        Math.min(25, Number(e.target.value) || 1)
-                      )
+                      Math.max(1, Math.min(25, Number(e.target.value) || 1))
                     )
                   }
                   className="input-number"
@@ -247,6 +303,36 @@ function App() {
                   Iniciar simulado
                 </button>
               </div>
+            </div>
+
+            {/* [TREINO PORTUGUÊS] – bloco de acesso rápido na tela inicial */}
+            <div className="portuguese-practice">
+              <div className="portuguese-practice-text">
+                <h3>📘 Treino focado em Língua Portuguesa</h3>
+                <p>
+                  Clique abaixo para iniciar um teste somente com as questões de
+                  Língua Portuguesa do novo simulado. No final ela verá:
+                </p>
+                <ul>
+                  <li>porcentagem de acertos só em Português;</li>
+                  <li>
+                    gabarito completo com o que marcou e a alternativa correta;
+                  </li>
+                  <li>PDF para acompanhar a evolução a cada tentativa.</li>
+                </ul>
+                <p className="help-text">
+                  As questões são embaralhadas toda vez que o treino é iniciado,
+                  usando o banco de Português do simulado TJ-RJ (05/10/2025).
+                </p>
+              </div>
+
+              <button
+                type="button"
+                className="btn-secondary portuguese-practice-button"
+                onClick={startPortuguesePractice}
+              >
+                Iniciar treino só de Português
+              </button>
             </div>
           </section>
         )}
@@ -293,9 +379,7 @@ function App() {
                             type="radio"
                             name={`q-${q.id}`}
                             checked={checked}
-                            onChange={() =>
-                              handleAnswerChange(q.id, idx)
-                            }
+                            onChange={() => handleAnswerChange(q.id, idx)}
                           />
                           <span className="option-letter">{letter})</span>
                           <span>{opt}</span>
@@ -334,8 +418,8 @@ function App() {
               <div>
                 <h2>Resultados</h2>
                 <p className="subtitle">
-                  Veja o desempenho geral e por matéria. Use isso para ajustar
-                  o plano de estudos.
+                  Veja o desempenho geral e por matéria. Use isso para ajustar o
+                  plano de estudos.
                 </p>
               </div>
               <button
@@ -355,9 +439,7 @@ function App() {
               </div>
               <div className="result-box">
                 <span className="result-label">% Geral</span>
-                <span className="result-value">
-                  {stats.percentGeneral}%
-                </span>
+                <span className="result-value">{stats.percentGeneral}%</span>
               </div>
               <div className="result-box">
                 <span className="result-label">Respondidas</span>
@@ -375,8 +457,7 @@ function App() {
                   <div
                     key={s.subject}
                     className={
-                      "subject-stat-card" +
-                      (isWeak ? " weak-subject" : "")
+                      "subject-stat-card" + (isWeak ? " weak-subject" : "")
                     }
                   >
                     <div className="subject-stat-header">
@@ -401,14 +482,11 @@ function App() {
             <div className="result-actions">
               <button
                 className="btn-secondary"
-                onClick={() => setStep("config")}
+                onClick={handleNewSimulation}
               >
                 Novo simulado
               </button>
-              <button
-                className="btn-primary"
-                onClick={handleGeneratePdf}
-              >
+              <button className="btn-primary" onClick={handleGeneratePdf}>
                 Gerar PDF com respostas
               </button>
             </div>

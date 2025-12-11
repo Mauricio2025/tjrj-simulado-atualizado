@@ -29,26 +29,28 @@ export const questions: Question[] = [
     subject: "Língua Portuguesa",
     topic: "Interpretação de texto",
     statement:
-      "Em um texto dissertativo-argumentativo, a tese corresponde, em regra, à:",
+      "Em um texto dissertativo sobre a importância do Poder Judiciário para a democracia, o autor afirma que “a confiança social na Justiça é construída diariamente pela atuação ética e técnica de seus servidores”. A partir desse trecho, assinale a alternativa que melhor traduz a ideia central.",
     options: [
-      "Exposição de dados estatísticos sem análise.",
-      "Opinião principal defendida pelo autor.",
-      "Conclusão que retoma argumentos secundários.",
-      "Introdução em que se apresentam apenas conceitos de dicionário."
+      "A confiança social depende apenas das decisões dos juízes, independentemente dos servidores.",
+      "A legitimidade do Poder Judiciário é resultado da atuação cotidiana do conjunto de pessoas que nele trabalham.",
+      "Os servidores são mais importantes que os magistrados na construção da confiança popular.",
+      "A confiança social independe do comportamento dos agentes públicos.",
+      "A democracia só existe se o Poder Judiciário for eleito diretamente pela população."
     ],
     correctIndex: 1,
-    source: "Autoral – Estrutura textual"
+    source: "Autoral – Interpretação de texto"
   },
   {
     id: 2,
     subject: "Língua Portuguesa",
-    topic: "Coesão e conectores",
+    topic: "Conectores conclusivos",
     statement:
-      "Assinale a alternativa em que o conectivo está empregado com valor de conclusão:",
+      "Assinale a alternativa em que o conectivo destacado expressa ideia de conclusão.",
     options: [
-      "Estudou pouco, mas obteve boa nota.",
-      "Revisou o conteúdo, portanto melhorou o desempenho.",
-      "Embora cansada, continuou realizando questões.",
+      "Estudou bastante, MAS não conseguiu a aprovação.",
+      "A banca era difícil, PORTANTO a preparação precisava ser intensa.",
+      "Gosta de Direito, PORQUE deseja estabilidade.",
+      "Fará o simulado AINDA que esteja cansada.",
       "Se estudar com regularidade, será aprovada."
     ],
     correctIndex: 1,
@@ -63,10 +65,11 @@ export const questions: Question[] = [
     options: [
       "Chegaremos à cerca de quinze minutos.",
       "O servidor retornou à sua mesa rapidamente.",
-      "Dirigiu-se à Secretaria do Tribunal.",
-      "Foram à muitas audiências ontem."
+      "Dirigiu-se à Secretaria de Recursos Humanos sem demora.",
+      "Entregou o relatório à cerca de vinte pessoas.",
+      "O acesso à internet estava indisponível à todos."
     ],
-    correctIndex: 2,
+    correctIndex: 1,
     source: "Autoral – Crase"
   },
   {
@@ -89,24 +92,9 @@ export const questions: Question[] = [
   {
     id: 5,
     subject: "Processo Civil",
-    topic: "Princípios",
+    topic: "Petição inicial – requisitos",
     statement:
-      "Pelo princípio da cooperação, previsto no CPC/2015, é correto afirmar que:",
-    options: [
-      "A condução do processo é tarefa exclusiva do juiz, sem deveres para as partes.",
-      "Juiz e partes devem atuar em colaboração para se obter, em tempo razoável, decisão de mérito justa e efetiva.",
-      "Cabe somente às partes evitar atos contrários à dignidade da justiça.",
-      "O juiz não pode interferir na produção de provas, que é responsabilidade exclusiva do autor."
-    ],
-    correctIndex: 1,
-    source: "Autoral – CPC/2015, princípios"
-  },
-  {
-    id: 6,
-    subject: "Processo Civil",
-    topic: "Petição inicial",
-    statement:
-      "Constitui requisito da petição inicial, nos termos do CPC, dentre outros:",
+      "De acordo com o Código de Processo Civil, a petição inicial deverá conter:",
     options: [
       "Apenas o nome das partes, dispensando o endereço.",
       "A indicação do juízo e a exposição do fato e dos fundamentos jurídicos do pedido.",
@@ -117,286 +105,301 @@ export const questions: Question[] = [
     source: "Autoral – Requisitos da petição inicial"
   },
   {
+    id: 6,
+    subject: "Processo Civil",
+    topic: "Prazos processuais",
+    statement:
+      "Conforme o CPC, os prazos processuais, salvo disposição em contrário, contam-se:",
+    options: [
+      "Em dias corridos, excluindo-se o dia do começo e incluindo-se o do vencimento.",
+      "Em dias úteis, excluindo-se o dia do começo e incluindo-se o do vencimento.",
+      "Sempre em meses, independentemente de previsão legal.",
+      "Em dias úteis ou corridos, a critério do juiz, sem necessidade de previsão legal."
+    ],
+    correctIndex: 1,
+    source: "Autoral – Contagem de prazos"
+  },
+  {
     id: 7,
     subject: "Processo Civil",
     topic: "Competência",
     statement:
-      "A competência absoluta caracteriza-se por:",
+      "A competência absoluta caracteriza-se por referir-se a matérias relacionadas:",
     options: [
-      "Poder ser modificada pela vontade das partes.",
-      "Relacionar-se, em regra, à matéria e à função.",
-      "Ser sempre territorial.",
-      "Ser fixada exclusivamente pelo valor da causa."
+      "Apenas ao valor da causa.",
+      "Apenas ao território.",
+      "À matéria, à pessoa ou à função.",
+      "À escolha do autor."
     ],
-    correctIndex: 1,
+    correctIndex: 2,
     source: "Autoral – Competência absoluta"
+  },
+  {
+    id: 8,
+    subject: "Processo Civil",
+    topic: "Recursos",
+    statement:
+      "De acordo com o CPC, o recurso cabível contra sentença proferida por juiz de primeiro grau é:",
+    options: [
+      "Recurso especial.",
+      "Recurso extraordinário.",
+      "Apelação.",
+      "Embargos de divergência."
+    ],
+    correctIndex: 2,
+    source: "Autoral – Recursos"
   },
 
   // Processo Penal ------------------------------------------------------
   {
-    id: 8,
-    subject: "Processo Penal",
-    topic: "Inquérito policial",
-    statement:
-      "O inquérito policial, em regra, possui as seguintes características:",
-    options: [
-      "É oral, público e contraditório.",
-      "É sigiloso, escrito e inquisitivo.",
-      "É presidido pelo Ministério Público.",
-      "Impede o oferecimento de denúncia sem sua conclusão."
-    ],
-    correctIndex: 1,
-    source: "Autoral – CPP, inquérito policial"
-  },
-  {
     id: 9,
     subject: "Processo Penal",
-    topic: "Ação penal",
+    topic: "Princípios – contraditório e ampla defesa",
     statement:
-      "A ação penal pública incondicionada é aquela em que:",
+      "No processo penal, o contraditório e a ampla defesa asseguram ao acusado:",
     options: [
-      "Depende de representação do ofendido.",
-      "Depende de autorização do Ministro da Justiça.",
-      "É promovida pelo Ministério Público, independentemente de manifestação da vítima.",
-      "Pode ser proposta por qualquer cidadão."
+      "Apenas o direito de falar ao final do processo.",
+      "O direito de participar dos atos processuais e de se manifestar sobre as provas produzidas.",
+      "A impossibilidade de ser condenado sem a presença de advogado particular.",
+      "O direito de escolher o juiz que irá julgá-lo."
     ],
-    correctIndex: 2,
-    source: "Autoral – Ação penal pública"
+    correctIndex: 1,
+    source: "Autoral – Contraditório e ampla defesa"
   },
   {
     id: 10,
     subject: "Processo Penal",
-    topic: "Princípios",
+    topic: "Prisão em flagrante",
     statement:
-      "O princípio da presunção de inocência assegura que:",
+      "De acordo com o CPP, a prisão em flagrante poderá ser efetuada:",
     options: [
-      "Ninguém será processado sem advogado particular.",
-      "Ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória.",
-      "Nenhuma prisão cautelar será possível antes da sentença.",
-      "Nenhuma prova testemunhal terá valor sem confissão do réu."
+      "Apenas pela autoridade policial.",
+      "Por qualquer pessoa do povo, em caso de flagrante delito.",
+      "Exclusivamente pelo Ministério Público.",
+      "Somente mediante ordem judicial escrita."
     ],
     correctIndex: 1,
-    source: "Autoral – CF/88, presunção de inocência"
+    source: "Autoral – Prisão em flagrante"
   },
 
   // Direito Constitucional ----------------------------------------------
   {
     id: 11,
     subject: "Direito Constitucional",
-    topic: "Remédios constitucionais",
+    topic: "Direitos fundamentais",
     statement:
-      "O mandado de segurança é o remédio constitucional adequado para proteger:",
+      "A Constituição Federal de 1988 garante que ninguém será submetido a tortura nem a tratamento desumano ou degradante. Esse direito é classificado como:",
     options: [
-      "Liberdade de locomoção, sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação.",
-      "Direito líquido e certo, não amparado por habeas corpus nem por habeas data.",
-      "Direito à obtenção de informações pessoais constantes de registros de entidades governamentais.",
-      "Direito à indenização por dano moral."
+      "Direito social.",
+      "Direito de nacionalidade.",
+      "Direito individual.",
+      "Direito político."
     ],
-    correctIndex: 1,
-    source: "Autoral – Mandado de segurança"
+    correctIndex: 2,
+    source: "Autoral – Direitos fundamentais"
   },
   {
     id: 12,
     subject: "Direito Constitucional",
-    topic: "Organização do Estado",
+    topic: "Separação de poderes",
     statement:
-      "A forma de Estado adotada pela Constituição Federal de 1988 é:",
+      "A separação de poderes no Brasil, segundo a CF/88, tem por finalidade:",
     options: [
-      "Estado unitário centralizado.",
-      "Confederação de Estados soberanos.",
-      "Federação, com autonomia dos entes federativos.",
-      "Monarquia federativa."
+      "Concentrar o poder decisório no Poder Executivo.",
+      "Evitar abusos por meio de freios e contrapesos entre os Poderes.",
+      "Retirar o papel legislativo do Congresso Nacional.",
+      "Garantir que o Judiciário atue subordinado ao Legislativo."
     ],
-    correctIndex: 2,
-    source: "Autoral – Forma de Estado brasileiro"
+    correctIndex: 1,
+    source: "Autoral – Separação de poderes"
   },
   {
     id: 13,
     subject: "Direito Constitucional",
-    topic: "Princípios da Administração Pública",
+    topic: "Controle de constitucionalidade",
     statement:
-      "Os princípios explícitos da Administração Pública previstos no art. 37 da CF podem ser resumidos pelo acrônimo:",
+      "O controle concentrado de constitucionalidade, no âmbito federal, é realizado principalmente pelo:",
     options: [
-      "LIPES: legalidade, impessoalidade, publicidade, eficiência e supremacia.",
-      "LIMPE: legalidade, impessoalidade, moralidade, publicidade e eficiência.",
-      "LIMPE: liberdade, igualdade, moralidade, publicidade e eficiência.",
-      "LIPME: legalidade, impessoalidade, probidade, moralidade e economicidade."
+      "Tribunal de Contas da União.",
+      "Supremo Tribunal Federal.",
+      "Superior Tribunal de Justiça.",
+      "Conselho Nacional de Justiça."
     ],
     correctIndex: 1,
-    source: "Autoral – CF/88, art. 37"
+    source: "Autoral – Controle concentrado"
   },
 
   // Direito Administrativo ----------------------------------------------
   {
     id: 14,
     subject: "Direito Administrativo",
-    topic: "Atos administrativos",
+    topic: "Princípios da Administração Pública",
     statement:
-      "A presunção de legitimidade dos atos administrativos significa que:",
+      "O princípio da impessoalidade, previsto no art. 37 da CF/88, indica que:",
     options: [
-      "Os atos administrativos nunca podem ser anulados.",
-      "Os atos administrativos sempre são justos.",
-      "Os atos administrativos são considerados válidos até prova em contrário.",
-      "Os atos administrativos são irrevogáveis."
+      "A Administração deve agir visando ao interesse público, sem favorecimento pessoal.",
+      "A Administração pode beneficiar parentes, desde que haja justificativa técnica.",
+      "O agente público responde sempre de forma pessoal pelos atos do órgão.",
+      "A publicidade dos atos administrativos deve ser restrita."
     ],
-    correctIndex: 2,
-    source: "Autoral – Atributos dos atos"
+    correctIndex: 0,
+    source: "Autoral – Princípio da impessoalidade"
   },
   {
     id: 15,
     subject: "Direito Administrativo",
-    topic: "Poder disciplinar",
+    topic: "Atos administrativos – atributos",
     statement:
-      "O poder disciplinar da Administração Pública relaciona-se a:",
+      "A presunção de legitimidade dos atos administrativos significa que:",
     options: [
-      "Aplicação de sanções a servidores e outras pessoas sujeitas à disciplina interna da Administração.",
-      "Edição de leis pelo Poder Legislativo.",
-      "Atuação do Ministério Público em ações civis públicas.",
-      "Controle de constitucionalidade exercido pelos tribunais."
+      "Os atos administrativos não podem ser anulados.",
+      "Os atos são considerados válidos até prova em contrário.",
+      "Os atos administrativos sempre produzem efeitos retroativos.",
+      "Os atos só podem ser questionados pelo próprio órgão que os editou."
     ],
-    correctIndex: 0,
-    source: "Autoral – Poderes administrativos"
+    correctIndex: 1,
+    source: "Autoral – Atributos dos atos administrativos"
   },
   {
     id: 16,
     subject: "Direito Administrativo",
-    topic: "Responsabilidade civil do Estado",
+    topic: "Serviços públicos",
     statement:
-      "Em regra, a responsabilidade civil do Estado por danos causados por seus agentes, nessa qualidade, é:",
+      "Concessão de serviço público é o contrato pelo qual a Administração:",
     options: [
-      "Subjetiva, exigindo prova de culpa do agente.",
-      "Objetiva, bastando a comprovação do dano e do nexo causal.",
-      "Inexistente, pois o Estado é imune a indenizações.",
-      "Condicionada à confissão do agente público."
+      "Permite ao particular o uso privativo de bem público.",
+      "Transfere a execução do serviço, por sua conta e risco, a um particular, por prazo determinado.",
+      "Autoriza o particular a executar serviço em caráter precário e revogável a qualquer tempo.",
+      "Transfere a propriedade do serviço ao particular."
     ],
     correctIndex: 1,
-    source: "Autoral – Responsabilidade civil do Estado"
+    source: "Autoral – Concessão de serviço público"
   },
 
   // Legislação TJRJ -----------------------------------------------------
   {
     id: 17,
     subject: "Legislação TJRJ",
-    topic: "Escolaridade do cargo",
+    topic: "Organização judiciária",
     statement:
-      "De acordo com o edital do TJRJ, o cargo de Técnico de Atividade Judiciária exige como escolaridade mínima:",
+      "A organização e o funcionamento do Tribunal de Justiça do Estado do Rio de Janeiro são disciplinados, entre outros diplomas, por:",
     options: [
-      "Nível fundamental completo.",
-      "Nível médio completo.",
-      "Nível superior em Direito.",
-      "Nível superior em qualquer área."
+      "Constituição Federal apenas.",
+      "Constituição Estadual e leis de organização judiciária.",
+      "Código de Processo Civil exclusivamente.",
+      "Lei de Responsabilidade Fiscal."
     ],
     correctIndex: 1,
-    source: "Autoral – Edital TJRJ, requisitos"
+    source: "Autoral – Organização do TJRJ"
   },
   {
     id: 18,
     subject: "Legislação TJRJ",
-    topic: "Regime jurídico",
+    topic: "Competência do TJRJ",
     statement:
-      "Quanto ao regime jurídico dos servidores do TJRJ, é correto afirmar que:",
+      "Compete originariamente ao Tribunal de Justiça do Estado do Rio de Janeiro, dentre outras hipóteses:",
     options: [
-      "Estão sujeitos exclusivamente à CLT.",
-      "Submetem-se a regime estatutário próprio do Poder Judiciário estadual.",
-      "Estão sujeitos a regime militar, pela relevância da função.",
-      "Não necessitam de concurso público para ingresso."
+      "Julgar contravenções penais em primeira instância.",
+      "Processar e julgar o Governador do Estado nos crimes comuns.",
+      "Legislar sobre matéria penal.",
+      "Homologar sentenças estrangeiras."
     ],
     correctIndex: 1,
-    source: "Autoral – Regime jurídico TJRJ"
-  },
-  {
-    id: 19,
-    subject: "Legislação TJRJ",
-    topic: "Deveres funcionais",
-    statement:
-      "Constitui dever do servidor do TJRJ, dentre outros:",
-    options: [
-      "Utilizar informações sigilosas em benefício próprio.",
-      "Zelar pela economia de material e pela conservação do patrimônio público.",
-      "Ausentar-se do serviço sem comunicação.",
-      "Recusar-se a cumprir ordens manifestamente legais."
-    ],
-    correctIndex: 1,
-    source: "Autoral – Deveres do servidor"
+    source: "Autoral – Competência originária"
   },
 
   // Ética ---------------------------------------------------------------
   {
-    id: 20,
+    id: 19,
     subject: "Ética",
-    topic: "Ética no serviço público",
+    topic: "Código de Ética do Servidor Público",
     statement:
-      "É conduta compatível com a ética e a moralidade administrativas:",
+      "De acordo com princípios éticos aplicáveis ao serviço público, é correto afirmar que o servidor deve:",
     options: [
-      "Favorecer parentes na distribuição de processos.",
-      "Utilizar a estrutura do órgão para fins particulares.",
-      "Atuar com cortesia, respeito e urbanidade no atendimento ao cidadão.",
-      "Ocultar informações de interesse coletivo para evitar reclamações."
+      "Atuar com neutralidade, ainda que isso signifique omitir irregularidades.",
+      "Buscar vantagens pessoais sempre que possível.",
+      "Zelar pela dignidade, decoro e boa-fé nas relações com o cidadão.",
+      "Recusar qualquer forma de controle social sobre sua atuação."
     ],
     correctIndex: 2,
-    source: "Autoral – Ética na Administração Pública"
+    source: "Autoral – Deveres éticos"
   },
   {
-    id: 21,
+    id: 20,
     subject: "Ética",
-    topic: "Improbidade administrativa",
+    topic: "Moralidade administrativa",
     statement:
-      "A prática de ato de improbidade administrativa pelo agente público pode acarretar, dentre outras consequências:",
+      "O princípio da moralidade administrativa exige que o agente público:",
     options: [
-      "Apenas advertência verbal, sem outras sanções.",
-      "Suspensão dos direitos políticos, perda da função pública e ressarcimento ao erário, conforme o caso.",
-      "Impossibilidade de responsabilização civil.",
-      "Imunidade penal absoluta."
+      "Atue apenas conforme a lei, sem considerar valores éticos.",
+      "Observe padrões de honestidade, lealdade e boa-fé.",
+      "Busque resultados, ainda que utilizando meios ilícitos.",
+      "Seja sempre condescendente com atrasos e faltas de colegas."
     ],
     correctIndex: 1,
-    source: "Autoral – Lei de Improbidade"
-  },
-  {
-    id: 22,
-    subject: "Ética",
-    topic: "Conflito de interesses",
-    statement:
-      "Configura conflito de interesses quando o agente público:",
-    options: [
-      "Desempenha função em dois órgãos públicos de forma lícita.",
-      "Possui, ao mesmo tempo, dever de decidir e interesse privado que possa influenciar sua decisão.",
-      "Cumpre integralmente a jornada de trabalho.",
-      "Recusa vantagens indevidas oferecidas por particular."
-    ],
-    correctIndex: 1,
-    source: "Autoral – Ética e conflito de interesses"
+    source: "Autoral – Moralidade administrativa"
   },
 
   // Pessoas com Deficiência ---------------------------------------------
   {
+    id: 21,
+    subject: "Pessoas com Deficiência",
+    topic: "Conceito de pessoa com deficiência",
+    statement:
+      "Segundo a Convenção sobre os Direitos das Pessoas com Deficiência, incorporada ao ordenamento brasileiro, considera-se pessoa com deficiência aquela que:",
+    options: [
+      "Apresenta qualquer doença crônica.",
+      "Tem impedimentos de longo prazo de natureza física, mental, intelectual ou sensorial que, em interação com diversas barreiras, pode obstruir sua participação plena e efetiva na sociedade.",
+      "Apresenta apenas impedimentos sensoriais temporários.",
+      "Possui incapacidade permanente para o trabalho."
+    ],
+    correctIndex: 1,
+    source: "Autoral – Conceito de pessoa com deficiência"
+  },
+  {
+    id: 22,
+    subject: "Pessoas com Deficiência",
+    topic: "Acessibilidade",
+    statement:
+      "O dever de garantir acessibilidade nos órgãos públicos inclui, entre outros aspectos:",
+    options: [
+      "Apenas a instalação de rampas de acesso.",
+      "Adaptação razoável de espaços, mobiliários, sistemas de comunicação e informação.",
+      "Exclusivamente a reserva de vagas de estacionamento.",
+      "Fornecimento de equipamentos apenas quando houver sobra orçamentária."
+    ],
+    correctIndex: 1,
+    source: "Autoral – Acessibilidade"
+  },
+  {
     id: 23,
     subject: "Pessoas com Deficiência",
-    topic: "Conceito",
+    topic: "Direitos fundamentais",
     statement:
-      "Nos termos da legislação brasileira, a pessoa com deficiência é aquela que tem impedimento de longo prazo que, em interação com barreiras, pode:",
+      "A pessoa com deficiência tem garantido, em igualdade de oportunidades com as demais pessoas:",
     options: [
-      "Apenas impedir a prática de atividades esportivas.",
-      "Ser completamente eliminado por tratamento médico.",
-      "Obstaculizar sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas.",
-      "Impossibilitar qualquer forma de trabalho."
+      "Apenas direito à saúde.",
+      "Direito à educação, ao trabalho, à cultura, ao lazer, entre outros.",
+      "Apenas direito à moradia e ao transporte.",
+      "Direitos sociais, mas não direitos políticos."
     ],
-    correctIndex: 2,
-    source: "Autoral – Conceito legal de pessoa com deficiência"
+    correctIndex: 1,
+    source: "Autoral – Direitos da pessoa com deficiência"
   },
   {
     id: 24,
     subject: "Pessoas com Deficiência",
-    topic: "Acessibilidade",
+    topic: "Inclusão social",
     statement:
-      "A acessibilidade, de acordo com a Lei 13.146/2015, refere-se à condição de:",
+      "A inclusão da pessoa com deficiência no mercado de trabalho deve ser promovida, entre outros meios, por:",
     options: [
-      "Uso de espaços apenas por pessoas sem deficiência.",
-      "Alcance, percepção e compreensão para utilização, com segurança e autonomia, de espaços, mobiliários, serviços e informações.",
-      "Uso restrito de tecnologias assistivas.",
-      "Desnecessidade de adaptações em prédios públicos."
+      "Reserva de percentual de cargos em empresas privadas e concursos públicos.",
+      "Exclusão de pessoas com deficiência de atividades consideradas complexas.",
+      "Criação de instituições segregadas para trabalho exclusivo de pessoas com deficiência.",
+      "Dispensa de adaptações razoáveis, para evitar custos às empresas."
     ],
-    correctIndex: 1,
-    source: "Autoral – Acessibilidade"
+    correctIndex: 0,
+    source: "Autoral – Inclusão no trabalho"
   },
   {
     id: 25,
@@ -412,5 +415,180 @@ export const questions: Question[] = [
     ],
     correctIndex: 1,
     source: "Autoral – Atendimento prioritário"
+  },
+
+  // ======================================================================
+  // QUESTÕES DE LÍNGUA PORTUGUESA – SIMULADO ESPECIAL TJ-RJ (05/10/2025)
+  // Adicionadas para o modo "Treino só de Português"
+  // ======================================================================
+  {
+    id: 26,
+    subject: "Língua Portuguesa",
+    topic: "Interpretação de texto – linguagem e pensamento",
+    statement:
+      "Segundo o autor, o que possibilita à linguagem expressar até mesmo pensamentos totalmente novos?",
+    options: [
+      "O fato de que todo pensamento já existe previamente na mente humana.",
+      "A analogia entre pensamento e sentença, na relação de todo e parte.",
+      "A repetição de estruturas linguísticas já consagradas culturalmente.",
+      "O uso de figuras de linguagem que ampliam o poder expressivo.",
+      "A capacidade natural do ser humano de criar conceitos abstratos."
+    ],
+    correctIndex: 1,
+    source:
+      "Estratégia – Simulado Especial TJ-RJ 05/10/2025 – Língua Portuguesa – Q1"
+  },
+  {
+    id: 27,
+    subject: "Língua Portuguesa",
+    topic: "Interpretação – período condicional",
+    statement:
+      "No trecho “Isso não seria possível se não pudéssemos distinguir no pensamento partes que correspondem a partes de uma sentença”, a condição para a impossibilidade está em",
+    options: [
+      "não haver analogia entre linguagem e pensamento.",
+      "não existir pensamento sem representação.",
+      "não distinguir as partes do pensamento e da sentença.",
+      "não existir relação entre palavra e coisa.",
+      "não haver clareza na comunicação humana."
+    ],
+    correctIndex: 2,
+    source:
+      "Estratégia – Simulado Especial TJ-RJ 05/10/2025 – Língua Portuguesa – Q2"
+  },
+  {
+    id: 28,
+    subject: "Língua Portuguesa",
+    topic: "Leitura – linguagem figurada",
+    statement:
+      "Quando o autor afirma “É verdade que falamos figuradamente quando aplicamos ao pensamento a relação todo-parte”, ele reconhece que",
+    options: [
+      "a comparação entre pensamento e linguagem é apenas uma metáfora, sem validade.",
+      "a metáfora pode ter imperfeições, mas é útil para compreender a relação.",
+      "o pensamento é, de fato, dividido em partes objetivas como na gramática.",
+      "o raciocínio figurado é superior ao raciocínio lógico.",
+      "a linguagem não consegue representar o pensamento adequadamente."
+    ],
+    correctIndex: 1,
+    source:
+      "Estratégia – Simulado Especial TJ-RJ 05/10/2025 – Língua Portuguesa – Q3"
+  },
+  {
+    id: 29,
+    subject: "Língua Portuguesa",
+    topic: "Interpretação – relação linguagem/pensamento",
+    statement:
+      "O trecho “a estrutura da sentença sirva como imagem da estrutura do pensamento” sugere que",
+    options: [
+      "a linguagem copia fielmente o pensamento.",
+      "a relação entre pensamento e linguagem é de espelhamento funcional.",
+      "a sentença cria o pensamento que depois será comunicado.",
+      "o pensamento é construído a partir da gramática.",
+      "não há relação entre sentença e pensamento."
+    ],
+    correctIndex: 1,
+    source:
+      "Estratégia – Simulado Especial TJ-RJ 05/10/2025 – Língua Portuguesa – Q4"
+  },
+  {
+    id: 30,
+    subject: "Língua Portuguesa",
+    topic: "Leitura – função do enunciado introdutório",
+    statement:
+      "No início do texto, a expressão “É surpreendente o que a linguagem consegue fazer” tem a função de",
+    options: [
+      "apresentar a tese central do autor.",
+      "introduzir uma metáfora poética.",
+      "antecipar uma crítica negativa à linguagem.",
+      "resumir a conclusão final.",
+      "indicar um argumento de autoridade."
+    ],
+    correctIndex: 0,
+    source:
+      "Estratégia – Simulado Especial TJ-RJ 05/10/2025 – Língua Portuguesa – Q5"
+  },
+  {
+    id: 31,
+    subject: "Língua Portuguesa",
+    topic: "Modalização – marcas de subjetividade",
+    statement:
+      "O uso de expressões como “é surpreendente” e “cabe aqui perguntar” revela que o texto",
+    options: [
+      "adota uma postura subjetiva, com marcas opinativas.",
+      "se mantém neutro, sem envolvimento do autor.",
+      "tem caráter instrucional, voltado a ensinar regras práticas.",
+      "busca apenas relatar dados objetivos sobre o pensamento.",
+      "se limita a descrever conceitos sem problematizá-los."
+    ],
+    correctIndex: 0,
+    source:
+      "Estratégia – Simulado Especial TJ-RJ 05/10/2025 – Língua Portuguesa – Q6"
+  },
+  {
+    id: 32,
+    subject: "Língua Portuguesa",
+    topic: "Pontuação – uso da vírgula",
+    statement:
+      "Entre as frases a seguir, indique aquela que apresenta erro de pontuação no que diz respeito ao emprego da vírgula.",
+    options: [
+      "Ao chegar ao trabalho, Maria percebeu que havia esquecido a pasta em casa.",
+      "Os resultados da pesquisa, foram divulgados pela equipe técnica na última reunião.",
+      "Durante o inverno rigoroso, muitos animais procuram abrigo em locais mais quentes.",
+      "É preciso cuidado, sobretudo, com a forma de comunicar más notícias à equipe.",
+      "Se o candidato não apresentar os documentos exigidos, não poderá assumir o cargo."
+    ],
+    correctIndex: 1,
+    source:
+      "Estratégia – Simulado Especial TJ-RJ 05/10/2025 – Língua Portuguesa – Q7"
+  },
+  {
+    id: 33,
+    subject: "Língua Portuguesa",
+    topic: "Morfologia – substantivo x adjetivo",
+    statement:
+      "Assinale a alternativa em que o termo ESTRANGEIRO pertence à classe do substantivo.",
+    options: [
+      "Os estrangeiros chegaram cedo ao porto, aguardando o desembarque da tripulação.",
+      "Ele fala com um sotaque claramente estrangeiro, difícil de identificar.",
+      "As mercadorias estrangeiras foram taxadas de maneira severa pelo governo.",
+      "Entre os convidados, havia uma senhora estrangeira muito simpática.",
+      "Sempre achei estranho esse ar estrangeiro presente em sua fala."
+    ],
+    correctIndex: 0,
+    source:
+      "Estratégia – Simulado Especial TJ-RJ 05/10/2025 – Língua Portuguesa – Q8"
+  },
+  {
+    id: 34,
+    subject: "Língua Portuguesa",
+    topic: "Vícios de linguagem – pleonasmo vicioso",
+    statement:
+      "O pleonasmo vicioso caracteriza-se pela repetição desnecessária de palavras ou ideias, gerando redundância na comunicação. Assinale a frase em que ocorre esse vício de linguagem.",
+    options: [
+      "Voltou a repetir os mesmos argumentos já apresentados na reunião anterior.",
+      "A empresa decidiu ampliar os investimentos em pesquisa e inovação tecnológica.",
+      "A cada ano, cresce a preocupação com a preservação ambiental em áreas urbanas.",
+      "Ele comprou um carro usado, mas em ótimo estado de conservação.",
+      "Os atletas se prepararam intensamente para a competição internacional."
+    ],
+    correctIndex: 0,
+    source:
+      "Estratégia – Simulado Especial TJ-RJ 05/10/2025 – Língua Portuguesa – Q9"
+  },
+  {
+    id: 35,
+    subject: "Língua Portuguesa",
+    topic: "Emprego de pronomes – colocação e repetição",
+    statement:
+      "Nas frases a seguir, há casos de inadequação no uso dos pronomes. Assinale a opção cuja construção está correta quanto ao emprego pronominal.",
+    options: [
+      "Esses documentos, precisamos analisá-los com bastante atenção.",
+      "O segredo, ninguém contou ele para mim.",
+      "As crianças, devemos proteger de qualquer perigo.",
+      "O que você, você não deveria ter dito aquilo.",
+      "O relatório, eles entregaram ele já revisado ontem à noite."
+    ],
+    correctIndex: 0,
+    source:
+      "Estratégia – Simulado Especial TJ-RJ 05/10/2025 – Língua Portuguesa – Q10"
   }
 ];
